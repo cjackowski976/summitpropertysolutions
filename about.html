@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About Summit Property Solutions — locally owned pest control in the Hudson Valley, NY. Based in Clinton Corners. Call 845-853-3505." />
+  <title>About Us | Summit Property Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <style>
+    .about-photo-hero {
+      width: 100%;
+      height: 420px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .about-main { background: var(--off-white); padding: 6rem 2rem; }
+    .about-main .container { max-width: 820px; }
+
+    .about-main h2 {
+      font-size: 1.7rem;
+      color: var(--green);
+      font-weight: 700;
+      margin: 3rem 0 1rem;
+    }
+
+    .about-main h2:first-of-type { margin-top: 0; }
+
+    .about-main p {
+      color: var(--muted);
+      font-size: 0.97rem;
+      line-height: 1.85;
+      margin-bottom: 1rem;
+      font-weight: 300;
+    }
+
+    .divider {
+      width: 40px;
+      height: 1.5px;
+      background: var(--green);
+      margin: 3rem 0;
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      margin-top: 2rem;
+    }
+
+    .value-card {
+      background: var(--white);
+      padding: 2rem 1.8rem;
+    }
+
+    .value-num {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      color: var(--green-light);
+      text-transform: uppercase;
+      margin-bottom: 0.8rem;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .value-card h3 {
+      color: var(--green);
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .value-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      font-weight: 300;
+      line-height: 1.7;
+    }
+
+    .cta-bar {
+      background: var(--green);
+      padding: 5rem 2rem;
+      text-align: center;
+    }
+
+    .cta-bar h2 { color: var(--white); font-size: 2.2rem; margin-bottom: 0.8rem; }
+    .cta-bar p  { color: rgba(255,255,255,0.5); margin-bottom: 2rem; font-weight: 300; }
+    .cta-btns   { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <span class="brand-name">Summit Property Solutions</span>
+      <span class="brand-tagline">Premier Property Protection</span>
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="tel:8458533505" class="nav-cta">845-853-3505</a></li>
+    </ul>
+  </nav>
+
+  <!-- FULL-WIDTH PHOTO -->
+  <img
+    src="images/hudson-valley.jpg"
+    alt="Hudson Valley"
+    class="about-photo-hero"
+  />
+
+  <!-- ABOUT CONTENT -->
+  <section class="about-main">
+    <div class="container">
+
+      <h2>Who We Are</h2>
+      <p>Summit Property Solutions is a locally owned and operated pest control company based in Clinton Corners, New York. We serve homeowners and businesses throughout the Hudson Valley with professional, reliable, and effective pest management.</p>
+      <p>We are not a national franchise. We are your neighbors, and we take genuine pride in the work we do for this community.</p>
+
+      <div class="divider"></div>
+
+      <h2>Our Mission</h2>
+      <p>Our mission is to provide premier property protection to every customer we serve. That means arriving on time, performing thorough work, and standing behind the results. When pests return between scheduled treatments, so do we — at no additional charge.</p>
+      <p>We use products that are proven effective and applied responsibly — with your family, pets, and the surrounding environment always in mind.</p>
+
+      <div class="divider"></div>
+
+      <h2>Why Local Matters</h2>
+      <p>When you hire a national pest control chain, you receive a technician following a script. When you hire Summit, you work with someone who knows the Hudson Valley — the climate, the landscape, and the specific pest pressures that affect homes and properties in this region.</p>
+      <p>We are also reachable when you need us. No hold queues, no automated systems — just a direct conversation with someone who knows your property.</p>
+
+      <div class="divider"></div>
+
+      <h2>Our Values</h2>
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="value-num">01</div>
+          <h3>Integrity</h3>
+          <p>Honest assessments and fair pricing. We will never recommend a service you do not need.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-num">02</div>
+          <h3>Community</h3>
+          <p>We live here too. We are invested in keeping Hudson Valley homes and families safe and comfortable.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-num">03</div>
+          <h3>Responsibility</h3>
+          <p>Treatments that are effective against pests and thoughtful about the safety of your home environment.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-num">04</div>
+          <h3>Quality</h3>
+          <p>We do not cut corners. Every job receives our full attention from initial inspection through follow-up.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta-bar">
+    <h2>Let Us Protect Your Property</h2>
+    <p>Contact us for a free inspection and quote. We are ready to help.</p>
+    <div class="cta-btns">
+      <a href="contact.html" class="btn btn-primary">Request a Free Quote</a>
+      <a href="tel:8458533505" class="btn btn-outline">845-853-3505</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p><strong>Summit Property Solutions</strong> &mdash; Premier Property Protection &mdash; Clinton Corners, NY &mdash; <a href="tel:8458533505">845-853-3505</a></p>
+    <p style="margin-top:6px;">Serving the Hudson Valley, New York &mdash; &copy; 2026</p>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.getElementById('nav-links');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
+  </script>
+</body>
+</html>

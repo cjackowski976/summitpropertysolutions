@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Summit Property Solutions — free pest control quotes for the Hudson Valley, NY. Call 845-853-3505 or fill out our form." />
+  <title>Contact | Summit Property Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <style>
+    .contact-page { background: var(--off-white); padding: 6rem 2rem; }
+
+    .contact-page-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: 5rem;
+      align-items: start;
+    }
+
+    .contact-sidebar h2 {
+      font-size: 1.7rem;
+      color: var(--green);
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    .contact-sidebar > p {
+      color: var(--muted);
+      margin-bottom: 2.5rem;
+      font-size: 0.95rem;
+      font-weight: 300;
+      line-height: 1.8;
+    }
+
+    .info-card {
+      padding: 1.2rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .info-card:last-of-type { border-bottom: none; }
+
+    .info-card strong {
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: var(--green-light);
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      margin-bottom: 5px;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .info-card span {
+      color: var(--text);
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .info-card a { color: var(--green); font-weight: 500; }
+    .info-card a:hover { text-decoration: underline; }
+
+    .contact-form-wrap {
+      background: var(--white);
+      padding: 3rem;
+      border: 1px solid var(--border);
+    }
+
+    .contact-form-wrap h2 {
+      font-size: 1.6rem;
+      color: var(--green);
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+    }
+
+    .contact-form-wrap > p {
+      color: var(--muted);
+      margin-bottom: 2rem;
+      font-size: 0.88rem;
+      font-weight: 300;
+    }
+
+    @media (max-width: 768px) {
+      .contact-page-inner { grid-template-columns: 1fr; gap: 3rem; }
+      .contact-form-wrap { padding: 2rem 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <span class="brand-name">Summit Property Solutions</span>
+      <span class="brand-tagline">Premier Property Protection</span>
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="tel:8458533505" class="nav-cta">845-853-3505</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1549517045-bc93de075e53?w=1600&q=80&fit=crop');"></div>
+    <h1>Contact Us</h1>
+    <p>Free inspections and quotes — flexible scheduling throughout the week</p>
+  </div>
+
+  <!-- CONTACT PAGE -->
+  <section class="contact-page">
+    <div class="contact-page-inner">
+
+      <div class="contact-sidebar">
+        <h2>Get In Touch</h2>
+        <p>Have a pest concern or want to learn about your options? We are happy to help — no pressure, no obligation.</p>
+
+        <div class="info-card">
+          <strong>Phone</strong>
+          <span>845-853-3505</span>
+        </div>
+        <div class="info-card">
+          <strong>Email</strong>
+          <span>cjackowski@summitpropertyprotection.com</span>
+        </div>
+        <div class="info-card">
+          <strong>Address</strong>
+          <span>2325 Salt Point Turnpike<br>Clinton Corners, NY 12514</span>
+        </div>
+        <div class="info-card">
+          <strong>Hours</strong>
+          <span>Monday – Friday: 7:00am – 6:00pm<br>Saturday: 8:00am – 2:00pm<br>Sunday: Closed</span>
+        </div>
+        <div class="info-card">
+          <strong>Service Area</strong>
+          <span>Hudson Valley, New York<br>Dutchess, Ulster, Columbia, Putnam,<br>Orange &amp; Greene Counties</span>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap">
+        <h2>Request a Free Quote</h2>
+        <p>Fill out the form below and we will respond within 24 hours.</p>
+
+        <div class="success-msg" id="success-msg">
+          Thank you — we received your request and will be in touch within 24 hours.
+        </div>
+
+        <form id="quote-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" name="first_name" placeholder="Jane" required />
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" name="last_name" placeholder="Smith" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" name="phone" placeholder="(845) 000-0000" required />
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" name="email" placeholder="jane@email.com" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Property Address</label>
+            <input type="text" name="address" placeholder="123 Main St, Poughkeepsie, NY" />
+          </div>
+          <div class="form-group">
+            <label>Property Type</label>
+            <select name="property_type" required>
+              <option value="" disabled selected>Select type...</option>
+              <option>Residential — Single Family Home</option>
+              <option>Residential — Multi-Family</option>
+              <option>Commercial Property</option>
+              <option>Rental Property</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Service Needed</label>
+            <select name="service" required>
+              <option value="" disabled selected>Select a service...</option>
+              <option>General Pest Control</option>
+              <option>Tick &amp; Mosquito Bundle</option>
+              <option>Rodent Control</option>
+              <option>Multiple Services</option>
+              <option>Not Sure — Need an Inspection</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Additional Details (optional)</label>
+            <textarea name="message" placeholder="Describe the issue you are experiencing or any questions you have..."></textarea>
+          </div>
+          <button type="submit" class="form-submit">Submit Request</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p><strong>Summit Property Solutions</strong> &mdash; Premier Property Protection &mdash; Clinton Corners, NY &mdash; <a href="tel:8458533505">845-853-3505</a></p>
+    <p style="margin-top:6px;">Serving the Hudson Valley, New York &mdash; &copy; 2026</p>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.getElementById('nav-links');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
+
+    document.getElementById('quote-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('success-msg').style.display = 'block';
+      this.reset();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      setTimeout(() => document.getElementById('success-msg').style.display = 'none', 6000);
+    });
+  </script>
+</body>
+</html>
