@@ -155,7 +155,7 @@
           Thank you — we received your request and will be in touch within 24 hours.
         </div>
 
-        <form id="quote-form">
+        <form id="quote-form" action="https://formspree.io/f/xlgajzyr" method="POST">
           <div class="form-row">
             <div class="form-group">
               <label>First Name</label>
@@ -224,13 +224,6 @@
     const navLinks  = document.getElementById('nav-links');
     hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
 
-    document.getElementById('quote-form').addEventListener('submit', function(e) {
-      e.preventDefault();
-      document.getElementById('success-msg').style.display = 'block';
-      this.reset();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-      setTimeout(() => document.getElementById('success-msg').style.display = 'none', 6000);
-    });
   </script>
 </body>
 </html>
